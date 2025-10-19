@@ -24,6 +24,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "551d9a6b-76d4-488f-9c5d-8c8165e5be39"
+      }
+    },
+    "owner": "holove"
   }
 }
